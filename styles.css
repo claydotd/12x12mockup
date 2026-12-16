@@ -541,6 +541,25 @@ p {
   background: url("assets/bullet-paper.svg") center / contain no-repeat;
 }
 
+.tier-price {
+  text-align: center;
+  margin: 0 0 1.25rem;
+  color: var(--ink);
+}
+
+.tier-price__amount {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.tier-price__note {
+  margin: 0.35rem 0 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
 .gold-note {
   margin: 0 0 1.25rem;
   padding: 0.85rem 1rem;
